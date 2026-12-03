@@ -1,5 +1,6 @@
 import Navbar from "./components/Navbar";
 import PhotoCarousel from "./components/PhotoCarousel";
+import ContactsSection from "./components/ContactsSection";
 import "./App.css";
 
 function App() {
@@ -132,6 +133,7 @@ function App() {
           </div>
         </section>
         <PhotoCarousel />
+        <ContactsSection />
       </main>
     </>
   );

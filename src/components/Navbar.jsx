@@ -15,11 +15,11 @@ function Navbar() {
         </a>
 
         <div className="flex items-center gap-10">
-          <a href="/" className="transition hover:text-sky-400">About US</a>
+          <a href="#home" className="transition hover:text-sky-400">About US</a>
           <a href="#services" className="transition hover:text-sky-400">Services</a>
           <a href="#photos" className="transition hover:text-sky-400">Photos</a>
           <a href="/" className="transition hover:text-sky-400">News</a>
-          <a href="/" className="transition hover:text-sky-400">Contact US</a>
+          <a href="#contact" className="transition hover:text-sky-400">Contact US</a>
           <a href="/" className="transition hover:text-sky-400">Careers</a>
           <a href="/" className="transition hover:text-sky-400">More</a>
         </div>
