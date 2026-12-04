@@ -28,9 +28,7 @@ function App() {
               Providing high-resolution airborne geophysical surveys for mineral
               and petroleum exploration, geological research, and environmental
               mapping worldwide since 1956.
-            </p>              <p className="max-w-lg text-lg leading-relaxed text-slate-600">
-  {`${import.meta.env.BASE_URL}images/aircraft.jpg`}
-</p>
+            </p>
 
             <div className="mt-2 flex w-full items-center justify-center gap-4">
               <a
