@@ -1,11 +1,10 @@
-
 function ContactSection() {
   return (
     <section
       id="contact"
-className="bg-gradient-to-br from-[#164E9A] via-[#123F7A] to-[#0D1E2D] px-8 py-24 md:px-16 lg:px-24"    >
+      className="bg-gradient-to-br from-[#164E9A] via-[#123F7A] to-[#0D1E2D] px-8 py-24 md:px-16 lg:px-24"
+    >
       <div className="mx-auto max-w-7xl">
-
         <div className="mb-14 text-center">
           <span className="text-2xl font-semibold uppercase tracking-[0.2em] text-sky-200">
             Get In Touch
@@ -13,12 +12,9 @@ className="bg-gradient-to-br from-[#164E9A] via-[#123F7A] to-[#0D1E2D] px-8 py-2
         </div>
 
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2">
-
           {/* Head Office */}
           <div className="rounded-xl border border-white/20 bg-[#FFFFFF]/10 p-8 text-white shadow-lg backdrop-blur-sm text-center">
-            <h3 className="mb-6 text-2xl font-bold">
-              Head Office
-            </h3>
+            <h3 className="mb-6 text-2xl font-bold">Head Office</h3>
 
             <p className="mb-6 leading-relaxed text-slate-300">
               Sander Geophysics Limited
@@ -55,12 +51,9 @@ className="bg-gradient-to-br from-[#164E9A] via-[#123F7A] to-[#0D1E2D] px-8 py-2
 
           {/* Email Contacts */}
           <div className="rounded-xl border border-white/20 bg-[#FFFFFF]/10 p-8 text-white shadow-lg backdrop-blur-sm text-center">
-            <h3 className="mb-6 text-2xl font-bold">
-              Email Inquiries
-            </h3>
+            <h3 className="mb-6 text-2xl font-bold">Email Inquiries</h3>
 
             <div className="space-y-7">
-
               <div>
                 <p className="mb-1 text-sm uppercase tracking-wider text-slate-400">
                   General Inquiries
@@ -96,16 +89,13 @@ className="bg-gradient-to-br from-[#164E9A] via-[#123F7A] to-[#0D1E2D] px-8 py-2
                   careers@sgl.com
                 </a>
               </div>
-
             </div>
           </div>
-
         </div>
 
         <p className="!mt-10 text-center text-sm text-slate-400">
           Sander Geophysics Limited · Ottawa, Canada
         </p>
-
       </div>
     </section>
   );

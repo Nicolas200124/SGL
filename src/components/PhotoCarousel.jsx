@@ -50,7 +50,7 @@ function PhotoCarousel() {
         <div className="relative mx-auto max-w-5xl text-center">
           <div className="overflow-hidden rounded-2xl shadow-2xl">
             <img
-              src="SGL/public/images/aircraft.jpg"
+              src={`${import.meta.env.BASE_URL}images/${photo.src}`}
               alt={photo.title}
               className="h-[280px] w-full object-cover sm:h-[400px] md:h-[500px]"
             />

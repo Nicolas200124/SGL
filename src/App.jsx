@@ -2,12 +2,15 @@ import Navbar from "./components/Navbar";
 import PhotoCarousel from "./components/PhotoCarousel";
 import ContactsSection from "./components/ContactsSection";
 import ServicesSection from "./components/ServiceSection";
+import NoticeBanner from "./components/NoticeBanner";
 import "./App.css";
 
 
 function App() {
   return (
     <>
+
+    <NoticeBanner />
       <Navbar />
 
       <main>
