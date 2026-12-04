@@ -55,7 +55,7 @@ function App() {
 
           <div className="w-full">
             <img
-              src={`${import.meta.env.BASE_URL}/public/images/aircraft.jpg`}
+              src={`${import.meta.env.BASE_URL}/images/aircraft.jpg`}
               alt="SGL engineering and industrial operations"
               className="h-[350px] w-full rounded-lg object-cover shadow-lg md:h-[500px]"
             />
