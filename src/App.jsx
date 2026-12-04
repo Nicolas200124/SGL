@@ -15,9 +15,9 @@ function App() {
           id="home"
           className="grid min-h-[calc(100vh-80px)] grid-cols-1 md:grid-cols-2 items-center gap-12 px-8 py-16 md:px-16 lg:px-24"
         >
-          <div className="flex flex-col items-start gap-6">
+          <div className="flex flex-col items-center gap-6 text-center">
             {/* <h1 className="max-w-xl text-3xl font-bold leading-tight text-[#142B40] md:text-4xl lg:text-5xl"> */}
-            <h1 className="max-w-xl text-xl font-bold leading-tight text-[#142B40]">
+            <h1 className="max-w-xl text-4xl font-bold leading-tight text-[#142B40]">
               Exploring the Earth through advanced airborne geophysics
             </h1>
 

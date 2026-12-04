@@ -15,7 +15,7 @@ className="bg-gradient-to-br from-[#164E9A] via-[#123F7A] to-[#0D1E2D] px-8 py-2
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2">
 
           {/* Head Office */}
-          <div className="rounded-xl border border-white/20 bg-[#FFFFFF]/10 p-8 text-white shadow-lg backdrop-blur-sm">
+          <div className="rounded-xl border border-white/20 bg-[#FFFFFF]/10 p-8 text-white shadow-lg backdrop-blur-sm text-center">
             <h3 className="mb-6 text-2xl font-bold">
               Head Office
             </h3>
@@ -54,7 +54,7 @@ className="bg-gradient-to-br from-[#164E9A] via-[#123F7A] to-[#0D1E2D] px-8 py-2
           </div>
 
           {/* Email Contacts */}
-          <div className="rounded-xl border border-white/20 bg-[#FFFFFF]/10 p-8 text-white shadow-lg backdrop-blur-sm">
+          <div className="rounded-xl border border-white/20 bg-[#FFFFFF]/10 p-8 text-white shadow-lg backdrop-blur-sm text-center">
             <h3 className="mb-6 text-2xl font-bold">
               Email Inquiries
             </h3>

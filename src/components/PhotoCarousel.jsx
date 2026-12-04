@@ -47,7 +47,7 @@ function PhotoCarousel() {
           </span>
         </div>
 
-        <div className="relative mx-auto max-w-5xl">
+        <div className="relative mx-auto max-w-5xl text-center">
           <div className="overflow-hidden rounded-2xl shadow-2xl">
             <img
               src="SGL/public/images/aircraft.jpg"
