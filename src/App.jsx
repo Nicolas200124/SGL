@@ -39,6 +39,10 @@ function App() {
                 {/* <span className="ml-3">→</span> */}
               </a>
 
+              <p>
+  {import.meta.env.BASE_URL}images/aircraft.jpg
+</p>
+
               <a
                 href="/careers"
                 className="inline-flex items-center rounded-md bg-[#142B40] px-7 py-3 font-semibold text-white transition hover:bg-[#1E405C]"
@@ -51,7 +55,7 @@ function App() {
 
           <div className="w-full">
             <img
-              src={`${import.meta.env.BASE_URL}images/aircraft.jpg`}
+              src={`${import.meta.env.BASE_URL}/public/images/aircraft.jpg`}
               alt="SGL engineering and industrial operations"
               className="h-[350px] w-full rounded-lg object-cover shadow-lg md:h-[500px]"
             />
